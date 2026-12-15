@@ -1,3 +1,6 @@
+FOR ATLEAST MATLAB VERSION R2025B
+
+
 All the blocks should be translatable in C besides ICARE, if you encouter any issues on that hit me up.
 eigen schur and icare methds are usabe for nxn systems, the higher you go the less i tested it.
 
